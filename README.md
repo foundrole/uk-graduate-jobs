@@ -1,13 +1,13 @@
 # UK graduate jobs and graduate schemes
 
-Graduate jobs, graduate schemes, internships, placements and apprenticeships in the United Kingdom, taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 250. Each role opens its job page on FoundRole.
+Graduate jobs, graduate schemes, internships, placements and apprenticeships in the United Kingdom, taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 249. Each role opens its job page on FoundRole.
 
-## Browse 250 jobs by category
+## Browse 249 jobs by category
 
 - [Graduate schemes and graduate jobs](#graduate-schemes-and-graduate-jobs): 40
 - [Internships](#internships): 25
 - [Placements](#placements): 22
-- [Apprenticeships](#apprenticeships): 163
+- [Apprenticeships](#apprenticeships): 162
 
 ## More on FoundRole
 
@@ -253,7 +253,6 @@ See more [graduate jobs on FoundRole](https://uk.foundrole.com/jobs?query=gradua
 | [Apprentice Autocare Mechanic](https://uk.foundrole.com/jobs/apprentice-autocare-mechanic-at-arnold-clark-01a23894-ba13-7336-8951-714cd7632f1a?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Essex, England | £16.7K/yr - £26.4K/yr | 2026-11-30 |
 | [HGV Driver Apprentice](https://uk.foundrole.com/jobs/hgv-driver-apprentice-at-arnold-clark-01a23894-a15e-79f8-a256-f497e33ded1c?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Coventry, England | £27K/yr - £27K/yr | 2026-11-30 |
 | [Heavy Vehicle Mechanic Apprenticeship Waverly](https://uk.foundrole.com/jobs/heavy-vehicle-mechanic-apprenticeship-waverly-at-arnold-clark-01a23894-ba17-73a0-8640-c2f7b5c3152f?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Farnham, England | £16.7K/yr - £26.4K/yr | 2026-11-30 |
-| [Heavy Vehicle Mechanic Apprentice](https://uk.foundrole.com/jobs/heavy-vehicle-mechanic-apprentice-at-arnold-clark-01a23894-ba0c-79e0-9701-c15e3bfcbc9c?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Enfield Town, England | £16.6K/yr - £26.4K/yr | 2026-11-30 |
 | [Autocare Mechanic Apprentice](https://uk.foundrole.com/jobs/autocare-mechanic-apprentice-at-arnold-clark-01a23894-ba13-78b0-8dc8-63c3b283e893?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Middlesbrough, England | £16.7K/yr - £26.4K/yr | 2026-11-30 |
 | [Customer Service Advisor Apprentice](https://uk.foundrole.com/jobs/customer-service-advisor-apprentice-at-arnold-clark-01a23894-ba0f-7274-a60e-6c4fe3f86619?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Leicester, England | £8/hr | 2026-11-30 |
 | [Customer Advisor Apprentice](https://uk.foundrole.com/jobs/customer-advisor-apprentice-at-arnold-clark-01a23894-ba0e-7524-82dc-20a18818a3dc?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Arnold Clark | Peterborough, England | £16.7K/yr - £26.1K/yr | 2026-11-30 |
