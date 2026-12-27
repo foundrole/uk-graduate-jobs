@@ -1,13 +1,13 @@
 # UK graduate jobs and graduate schemes
 
-Graduate jobs, graduate schemes, internships, placements and apprenticeships in the United Kingdom, taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 471. Each role opens its job page on FoundRole.
+Graduate jobs, graduate schemes, internships, placements and apprenticeships in the United Kingdom, taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 469. Each role opens its job page on FoundRole.
 
-## Browse 471 jobs by category
+## Browse 469 jobs by category
 
 - [Graduate schemes and graduate jobs](#graduate-schemes-and-graduate-jobs): 111
-- [Internships](#internships): 35
-- [Placements](#placements): 51
-- [Apprenticeships](#apprenticeships): 274
+- [Internships](#internships): 33
+- [Placements](#placements): 53
+- [Apprenticeships](#apprenticeships): 272
 
 ## More on FoundRole
 
@@ -173,13 +173,13 @@ See more [graduate jobs on FoundRole](https://uk.foundrole.com/jobs?query=gradua
 | [Plant Pathology Internship – Strawberry](https://uk.foundrole.com/jobs/plant-pathology-internship-strawberry-at-bayer-01a27b6a-b926-7c63-87cc-6f78396aeb3e?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Bayer | United Kingdom | £27K/yr | 2026-12-15 |
 | [Research & Administrative Intern, Restitution](https://uk.foundrole.com/jobs/research-and-administrative-intern-restitution-at-christies-01a27a5d-f63b-7aa8-99f5-b8a73dcf9f5d?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Christie's | London, England | £26.9K/yr | 2026-12-15 |
 | [Graduate Intern – Market Intelligence and Support](https://uk.foundrole.com/jobs/graduate-intern-market-intelligence-support-at-university-of-derby-01a27461-7b7a-718c-81d1-8c560110bc18?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | University of Derby | Derby, England | £27.5K/yr - £28.4K/yr | 2026-12-13 |
-| [OPCC Intern](https://uk.foundrole.com/jobs/opcc-intern-at-derbyshire-constabulary-01a2565d-f60c-7bd0-81da-cb4a684fea64?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | The Office of Police and Crime Commissioner for Derbyshire · Derbyshire Constabulary | Force Headquarters, United Kingdom | £27.1K/yr | 2026-12-07 |
-| [Process Engineering Intern](https://uk.foundrole.com/jobs/process-engineering-intern-at-unternehmensgruppe-theo-muller-01a25061-b966-7190-ad04-bffb18d39043?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Unternehmensgruppe Theo Müller | Severn Beach, England | £27.5K/yr | 2026-12-06 |
 
 ## Placements
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Engineering and Project Management 12 Month Industrial Placement Scheme](https://uk.foundrole.com/jobs/engineering-project-management-12-month-industrial-placement-scheme-at-caterpillar-01a2b512-e348-7341-bbc1-1948b65c8db8?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Caterpillar | Shrewsbury, England | £26K/yr | 2026-12-26 |
+| [Environmental Health & Safety (12 Month Placement Scheme)](https://uk.foundrole.com/jobs/environmental-health-and-safety-at-caterpillar-01a2b512-ff31-7e37-bd42-c5c8b95539da?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Caterpillar | Belfast, Northern Ireland | £26K/yr | 2026-12-26 |
 | [12 Month Placement Scheme](https://uk.foundrole.com/jobs/12-month-placement-scheme-at-caterpillar-01a2ab46-6a2a-7c03-96e5-2e3ed1276825?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Caterpillar | Belfast, Northern Ireland | £26K/yr | 2026-12-24 |
 | [Electrical Systems Engineering - 12 Month Industrial Placement Scheme](https://uk.foundrole.com/jobs/electrical-systems-engineering-12-month-industrial-placement-scheme-at-caterpillar-01a2aadc-11a1-747c-98d8-0bcd35348d2f?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Caterpillar | Peterborough, England | £26K/yr | 2026-12-24 |
 | [Finance - 12 Month Placement Student](https://uk.foundrole.com/jobs/finance-12-month-placement-student-at-caterpillar-01a2aadc-1aa6-7a6f-9556-21ea8b02c9f1?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Caterpillar | Peterborough, England | £26K/yr | 2026-12-24 |
@@ -236,13 +236,14 @@ See more [graduate jobs on FoundRole](https://uk.foundrole.com/jobs?query=gradua
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Modern Apprentice - Business Admin](https://uk.foundrole.com/jobs/modern-apprentice-business-admin-at-east-ayrshire-council-01a2a59a-73e0-739a-81f4-d41e25f2948f?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | east ayrshire council | Kilmarnock, Scotland | £10.85/hr - £13.45/hr | 2026-12-24 |
+| [Cruise Ship Art Sales Associate-Auctioneer Apprenticeship \| UK applicants](https://uk.foundrole.com/jobs/cruise-ship-art-sales-associate-auctioneer-apprenticeship-at-artauctionsabroad-01a2b55a-4931-74e0-913b-2ae3914ce8a4?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Artauctionsabroad | Manchester, England | $50K/yr - $80K/yr | 2026-12-24 |
+| [Modern Apprentice - Business Admin](https://uk.foundrole.com/jobs/modern-apprentice-business-admin-at-east-ayrshire-council-01a2a59a-73e0-739a-81f4-d41e25f2948f?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | East Ayrshire Council | Kilmarnock, Scotland | £10.85/hr - £13.45/hr | 2026-12-24 |
 | [Level 2 Business Administration Apprentice (Neighbourhoods)](https://uk.foundrole.com/jobs/level-2-business-administration-apprentice-at-middlesbrough-council-01a2aaeb-3fb4-7c14-b2cb-047fe4652ca3?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Middlesbrough Council | Middlesbrough, England | £15.4K/yr | 2026-12-24 |
 | [Apprentice Dental Nurse - Devon](https://uk.foundrole.com/jobs/apprentice-dental-nurse-devon-at-mydentist-uk-01a2aaac-e410-70ca-80ec-5c6cf4f3784f?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | mydentist (UK) | Newton Abbot, England | £16.6K/yr - £26.4K/yr | 2026-12-24 |
 | [Sales Executive Apprentice](https://uk.foundrole.com/jobs/sales-executive-apprentice-at-global-connect-01a2aaac-e40d-75fa-8f32-7ab278e7feac?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Global Connect | Widnes, England | £20K/yr | 2026-12-24 |
 | [Apprentice Dental Nurse - Mydentist](https://uk.foundrole.com/jobs/apprentice-dental-nurse-mydentist-at-mydentist-uk-01a2aaac-e410-7650-861e-862dad895ffc?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | mydentist (UK) | Hayes, England | £16.6K/yr - £26.4K/yr | 2026-12-24 |
-| [Modern Apprentice - Digital Marketing](https://uk.foundrole.com/jobs/modern-apprentice-digital-marketing-at-east-ayrshire-council-01a2a59a-73df-75b2-ac0e-d128ce42f027?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | east ayrshire council | Kilmarnock, Scotland | £10.85/hr - £13.45/hr | 2026-12-24 |
-| [Modern Apprentice - Digital Technology (IT Support)](https://uk.foundrole.com/jobs/modern-apprentice-digital-technology-it-support-at-east-ayrshire-council-01a2a59a-702f-7746-9a2d-9a27924c29d7?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | east ayrshire council | Kilmarnock, Scotland | £10.85/hr - £13.45/hr | 2026-12-24 |
+| [Modern Apprentice - Digital Marketing](https://uk.foundrole.com/jobs/modern-apprentice-digital-marketing-at-east-ayrshire-council-01a2a59a-73df-75b2-ac0e-d128ce42f027?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | East Ayrshire Council | Kilmarnock, Scotland | £10.85/hr - £13.45/hr | 2026-12-24 |
+| [Modern Apprentice - Digital Technology (IT Support)](https://uk.foundrole.com/jobs/modern-apprentice-digital-technology-it-support-at-east-ayrshire-council-01a2a59a-702f-7746-9a2d-9a27924c29d7?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | East Ayrshire Council | Kilmarnock, Scotland | £10.85/hr - £13.45/hr | 2026-12-24 |
 | [HR Apprentice Level 3 - Accord UK Ltd](https://uk.foundrole.com/jobs/hr-apprentice-level-3-accord-uk-ltd-at-cogent-skills-01a2a9df-c5b0-76ad-b3a7-c912a1b3e327?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Cogent Skills | Barnstaple, England | £15.6K/yr | 2026-12-24 |
 | [Early Years Apprentice](https://uk.foundrole.com/jobs/early-years-apprentice-at-mini-badgers-childminding-01a2a949-f379-76bf-b806-bbf365175d73?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Mini Badgers Childminding | Bournemouth, England | £16.6K/yr | 2026-12-24 |
 | [Apprentice Civil Engineer Bristol (Rivers)](https://uk.foundrole.com/jobs/apprentice-civil-engineer-at-jacobs-solutions-01a2a999-ae6d-73d9-acd3-e59655957483?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Jacobs Solutions | Bristol, England | £21K/yr | 2026-12-24 |
@@ -315,7 +316,7 @@ See more [graduate jobs on FoundRole](https://uk.foundrole.com/jobs?query=gradua
 | [Civil Engineer Degree Apprentice - Water - Birmingham](https://uk.foundrole.com/jobs/civil-engineer-degree-apprentice-water-birmingham-at-atkinsrealis-01a2a4a9-517e-7558-81b9-1be6f7444bc0?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | AtkinsRéalis | Bristol, England | £27.5K/yr | 2026-12-23 |
 | [Apprentice Civil Engineer (Rivers & Surface Water) Leeds](https://uk.foundrole.com/jobs/apprentice-civil-engineer-at-jacobs-solutions-01a2a4a9-562c-7ae4-8c5c-d08c4b65a1f6?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Jacobs Solutions | Leeds, England | £21K/yr | 2026-12-23 |
 | [Contract Administration Apprentice](https://uk.foundrole.com/jobs/contract-administration-apprentice-at-fp-mccann-01a2a4a9-4e9d-78c8-8ec3-faf50d438b61?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | FP McCann | Grantham, England | £15.6K/yr - £24.8K/yr | 2026-12-23 |
-| [Bus and Coach Electrical Apprentice](https://uk.foundrole.com/jobs/bus-coach-electrical-apprentice-at-selwyns-travel-01a2a4a9-4e9c-7036-a3c0-7f33cc8e3541?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | selwyns travel | Manchester, England | £16.6K/yr - £26.4K/yr | 2026-12-23 |
+| [Bus and Coach Electrical Apprentice](https://uk.foundrole.com/jobs/bus-coach-electrical-apprentice-at-selwyns-travel-01a2a4a9-4e9c-7036-a3c0-7f33cc8e3541?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Selwyns Travel | Manchester, England | £16.6K/yr - £26.4K/yr | 2026-12-23 |
 | [BSc Diagnostic Radiography Apprentice](https://uk.foundrole.com/jobs/bsc-diagnostic-radiography-apprentice-at-royal-devon-university-healthcare-nhs-foundation-trust-01a2a43c-28b8-7b39-852a-98e1eff9e0db?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Royal Devon University Healthcare NHS Foundation Trust | Barnstaple, England | £32.1K/yr - £39K/yr | 2026-12-23 |
 | [Childcare Apprenticeship - Level 3](https://uk.foundrole.com/jobs/childcare-apprenticeship-level-3-at-tops-day-nurseries-01a2a384-0b5d-7e22-9512-fd7866169fa4?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Shoots Sales · Tops Day Nurseries | Hemel Hempstead, England | £12.71/hr | 2026-12-23 |
 | [Retail Apprentice](https://uk.foundrole.com/jobs/retail-apprentice-at-farmfoods-01a2a386-6dbc-72ba-8f98-46ef73a66c5f?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Farmfoods | Colchester, England | £10.95/hr | 2026-12-23 |
@@ -507,9 +508,6 @@ See more [graduate jobs on FoundRole](https://uk.foundrole.com/jobs?query=gradua
 | [Apprenticeship Scheme 2027 – Electrical Craft (Level 3)](https://uk.foundrole.com/jobs/apprenticeship-scheme-electrical-craft-level-3-at-united-kingdom-national-nuclear-laboratory-01a2722d-9d18-7d72-b192-845318b80b76?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | United Kingdom National Nuclear Laboratory | Seascale, England | £22.1K/yr | 2026-12-13 |
 | [Apprenticeship Scheme 2027 – Health Physics (Level 2)](https://uk.foundrole.com/jobs/apprenticeship-scheme-health-physics-level-2-at-united-kingdom-national-nuclear-laboratory-01a2722d-9d1b-70a5-966f-3940ca8818c8?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | United Kingdom National Nuclear Laboratory | Seascale, England | £22.1K/yr | 2026-12-13 |
 | [Apprenticeship Scheme 2027 – Plant Inspection (Level 5)](https://uk.foundrole.com/jobs/apprenticeship-scheme-plant-inspection-level-5-at-united-kingdom-national-nuclear-laboratory-01a2722d-9d1a-7a2d-864a-ab6b36493351?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | United Kingdom National Nuclear Laboratory | Seascale, England | £22.1K/yr | 2026-12-13 |
-| [Engineering - Digital and Technology Solutions Degree Apprenticeship 2027](https://uk.foundrole.com/jobs/engineering-digital-technology-solutions-degree-apprenticeship-at-capgemini-01a1fa07-09f5-7087-a7ae-a75839b2afef?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Capgemini | Telford, England | £26.5K/yr | 2026-12-11 |
-| [Digital Print Apprentice](https://uk.foundrole.com/jobs/digital-print-apprentice-at-deltservices-01a25a09-cefa-7c6e-83b6-c75ad3c6f5cc?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Deltservices | Plymouth, England | £18.3K/yr | 2026-12-07 |
-| [Non-Destructive Testing Engineering Degree Apprenticeship - Ansty, UK](https://uk.foundrole.com/jobs/non-destructive-testing-engineering-degree-apprenticeship-ansty-uk-at-rolls-royce-01a268f9-8c78-72be-afd8-6817364a4252?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers) | Rolls-Royce | Anstey, England | £23.9K/yr | 2026-12-06 |
 
 Run by [FoundRole](https://uk.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=uk-early-careers), a job search service. A bot updates this list from employers' own career sites.
 
